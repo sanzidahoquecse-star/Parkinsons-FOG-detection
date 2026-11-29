@@ -1,0 +1,14 @@
+{
+    "architecture": "FoGCNNBiMamba",
+    "epoch": 10,
+    "seed": 42,
+    "threshold": 0.5,
+    "validation": {
+        "loss": 0.5228410728029219,
+        "accuracy": 0.9017223910840932,
+        "precision": 0.3798449612403101,
+        "recall": 0.7424242424242424,
+        "f1": 0.5025641025641026,
+        "balanced_accuracy": 0.827781068009081
+    }
+}
