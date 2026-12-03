@@ -1,0 +1,18 @@
+{
+    "dataset": "TDCSFOG",
+    "architecture": "FoGCNNBiMamba",
+    "epoch": 10,
+    "seed": 42,
+    "threshold": 0.5,
+    "window_size": 512,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "validation": {
+        "loss": 0.2213273121628002,
+        "accuracy": 0.8865862313697658,
+        "precision": 0.8912901113294041,
+        "recall": 0.9313412408759124,
+        "f1": 0.9108756274400446,
+        "balanced_accuracy": 0.872096776018565
+    }
+}
