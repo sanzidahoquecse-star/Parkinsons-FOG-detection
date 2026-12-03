@@ -1,0 +1,27 @@
+{
+    "model": "Baseline CNN",
+    "dataset": "TDCSFOG",
+    "seed": 42,
+    "epochs": 20,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "best_epoch": 20,
+    "best_validation_f1": 0.8803817373386834,
+    "test_metrics": {
+        "accuracy": 0.8085351787773933,
+        "precision": 0.5866071428571429,
+        "recall": 0.7657342657342657,
+        "f1": 0.6643073811931244,
+        "balanced_accuracy": 0.79416981485947
+    },
+    "confusion_matrix": [
+        [
+            2147,
+            463
+        ],
+        [
+            201,
+            657
+        ]
+    ]
+}
